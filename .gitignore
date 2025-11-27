@@ -1,0 +1,43 @@
+# Dart / Flutter
+.dart_tool/
+.packages
+.buildlog/
+.flutter-plugins
+.flutter-plugins-dependencies
+.meliorate
+pubspec.lock
+
+build/
+
+# Android
+android/.gradle/
+android/local.properties
+android/**/build/
+android/**/*.iml
+android/app/.cxx/
+android/**/cmake-build-debug/
+android/**/cmake-build-release/
+android/key.properties
+android/app/*.keystore
+android/app/*.jks
+android/.cxx/
+android/**/cmake-build-*/
+
+# iOS
+ios/Pods/
+ios/Podfile.lock
+ios/.symlinks/
+ios/Flutter/App.framework
+ios/Flutter/Flutter.framework
+ios/Flutter/Flutter.podspec
+ios/Flutter/engine/
+ios/DerivedData/
+ios/Runner.xcworkspace/
+
+# Example
+example/build/
+example/.dart_tool/
+example/pubspec.lock
+example/ios/Pods/
+example/android/.gradle/
+example/android/local.properties
