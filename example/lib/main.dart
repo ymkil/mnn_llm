@@ -51,7 +51,7 @@ class _MyAppState extends State<MyApp> {
     if (!await modelsDir.exists()) {
       await modelsDir.create(recursive: true); // recursive: true 可以创建多层目录
     }
-    _pathController.text = '${modelsDir.path}/Hunyuan-0.5B-Instruct-MNN';
+    _pathController.text = '${modelsDir.path}/gemma-3-1b-it-qat-q4_0-gguf-MNN/config.json';
   }
 
 

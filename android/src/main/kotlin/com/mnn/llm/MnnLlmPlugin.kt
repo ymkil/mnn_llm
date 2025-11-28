@@ -106,13 +106,10 @@ class MnnLlmPlugin: FlutterPlugin, MethodCallHandler, EventChannel.StreamHandler
                             mainHandler.post {
                                 if (progress != null) {
                                     sink.success(progress)
-                                } else {
-                                    // null means end of stream
-                                    sink.success("<EOS>")
                                 }
                             }
                         }
-                        return true // Continue generation
+                        return false // Continue generation
                     }
                 })
                 
